@@ -45,7 +45,7 @@ Steps to release a new version of FlatBuffers to github:
   * `python setup.py bdist_wheel`
   * `twine upload dist/flatbuffers-1.9.tar.gz`
   * `twine upload dist/flatbuffers-1.9-py2.py3-none-any.whl`
-  * `rm -rf python/build`
+  * `rm -rf build`
   * See release on: https://pypi.org/project/flatbuffers/
   * (more detail here: https://github.com/google/flatbuffers/issues/4507#issuecomment-396370441)
 * For Rust:
