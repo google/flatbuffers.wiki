@@ -39,6 +39,7 @@ Steps to release a new version of FlatBuffers to github:
 * For Dart:
   * Run `cd dart && sh publish.sh`
 * For Python:
+  * `cd python`
   * `export VERSION="1.9"`
   * `python setup.py sdist`
   * `python setup.py bdist_wheel`
