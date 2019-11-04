@@ -50,3 +50,5 @@ Steps to release a new version of FlatBuffers to github:
   * (more detail here: https://github.com/google/flatbuffers/issues/4507#issuecomment-396370441)
 * For Rust:
   * Tell @rw to upload after release.
+* For C#:
+  * Follow these steps for a first time release: https://docs.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-the-dotnet-cli
