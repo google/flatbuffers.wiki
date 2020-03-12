@@ -1,7 +1,10 @@
 Steps to release a new version of FlatBuffers to github:
-* Change the version number in base.h, package.json, pom.xml (and various such files in grpc/), CMakeLists.txt (FlatBuffers_Library_SONAME_FULL), dart/pubspec.yaml, rust/cargo.toml (not same as FlatBuffers version), Constants.java, FlatBufferConstants.cs, idl_gen_java/csharp/kotlin.cpp
+* Change the version number in base.h, package.json, pom.xml (and various such files in grpc/), CMakeLists.txt (FlatBuffers_Library_SONAME_FULL), dart/pubspec.yaml, rust/cargo.toml (not same as FlatBuffers version), Constants.java, FlatBufferConstants.cs, idl_gen_java/csharp/kotlin/swift.cpp
+* re-build flatc
 * runs generate_code.sh to ensure there's no missing files.
   * And also because the version number is in some generated files.
+  * Also run SwiftTest.sh in tests/FlatBuffers.Test.Swift since it generates code (FIXME)
+  * ../../../../flatc --swift --grpc greeter.fbs in tests/FlatBuffers.GRPC.Swift/Sources/Model (FIXME)
 * (search for 1.12 and 1_12 to be sure).
 * push to github.
 * Update the documentation remote branch `gh-pages` that hosts what is shown at http://google.github.io/flatbuffers/ using something like (warning, this will go live instantly):
