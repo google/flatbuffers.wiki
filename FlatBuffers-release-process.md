@@ -23,7 +23,7 @@ Steps to release a new version of FlatBuffers to github:
   * `git tag -a -m "FlatBuffers release 1.0.0" v1.0.0`
 * git push yourgithubremotename v1.0.0
 * On the github releases page, add a release description to this tag, with a description of what changed etc.
-  * Also compile a 32bit release flatc.exe on Windows, and add it to this release as additional file (make sure to do this with the latest version so it has the correct version number).
+  * Also add flatc binaries from the last CI run for win/lin/mac
 * For JS:
   * (version has already been changed in package.json)
   * (on npm <4.0): `npm run append-esm-export`
