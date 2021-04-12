@@ -42,6 +42,7 @@ Steps to release a new version of FlatBuffers to github:
   * For gRPC:
     * NOTE: since this depends on the main flatbuffers package, typically needs to wait until that is done uploading!
     * in dir grpc, `mvn deploy`
+    * May need a `mvn clean` first if it fails: https://github.com/google/flatbuffers/issues/5856
 * For Dart:
   * Run `cd dart && sh publish.sh`
   * Results here: https://pub.dev/packages/flat_buffers
