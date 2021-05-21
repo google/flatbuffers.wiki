@@ -4,7 +4,7 @@ This is a long topic, but one thing to highlight is the _range_ of possible use 
 <-- speed(C++) -------------------------- flexibity -->
    -flatb-structs-
               ------flatbuffer-tables------
-                                       -flexbuffers-
+                                     --flexbuffers--
 -structs-
            -capnproto-
                              ---protobuf---
