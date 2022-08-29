@@ -84,6 +84,11 @@ Steps to release a new version of FlatBuffers to github:
 1. `npm publish`
 1. Should be live here relatively quickly: https://www.npmjs.com/package/flatbuffers
 
+## Rust ([crates.io](https://crates.io/crates/flatbuffers))
+1. `cd rust/flatbuffers/`
+2. Verify `Cargo.toml` version
+3. `cargo publish`
+
 ## To Categorize / Old Notes
 
 * Change the version number in base.h, package.json, pom.xml (and various such files in grpc/), CMakeLists.txt (FlatBuffers_Library_SONAME_FULL), CMake/Version.cmake, dart/pubspec.yaml, rust/cargo.toml (not same as FlatBuffers version), Constants.java, FlatBufferConstants.cs, idl_gen_java/csharp/kotlin/swift.cpp
@@ -144,8 +149,6 @@ Steps to release a new version of FlatBuffers to github:
   * `rm -rf build`
   * See release on: https://pypi.org/project/flatbuffers/
   * (more detail here: https://github.com/google/flatbuffers/issues/4507#issuecomment-396370441)
-* For Rust:
-  * Tell @rw to upload after release.
 * For C#:
   * Follow these steps for a first time release: https://docs.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-the-dotnet-cli
   * Then close https://github.com/google/flatbuffers/issues/4162
