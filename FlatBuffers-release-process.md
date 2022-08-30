@@ -1,18 +1,35 @@
 Steps to release a new version of FlatBuffers to github:
 
-## Flatc and C++
+# Update Version Identifiers
 
 1. Update version in `include/flatbuffers/base.h`
 1. Update version in `CMake/Version.cmake`
 1. Update version-check in generated `include/flatbuffers/reflection_generated.h`
-
+   
    This is needed because we have a catch-22 where we use this generated file within flatc, which makes that file. But it will complain that the flatbuffer libraries mismatch.
 
 1. Update version-check in generated `tests/evolution_v1_generated.h` and `tests/evolution_v2_generated.h`
-1. Rebuild `flatc`
-1. Run `scripts/generated_code.py`
+1. Update version in `pom.xml`
+1. Update version in `package.json`
+1. Update version in `dart/pubspec.yaml`
+1. Update version in `python/flatbuffers/_version.py`
+
+   See Python steps below to do it as part of the script
+
+1. Find-Replace globally: `FlatBuffersVersion_Y_Y_Y` with `FlatBuffersVersion_X_X_X`
+1. Find-Replace globally: `FLATBUFFERS_Y_Y_Y()` with `FLATBUFFESR_X_X_X()`
+
+   Note: Skip the one in `android/app/src/main/java` for now.
+
+# Language Distributions
+
+## Flatc and C++
+
+1. `make clean`
+1. `make -j`
+1. `scripts/generated_code.py`
 1. Update `CHANGELOG.md`
-1. Make a git commit with a message: `Flatbuffers Version X.X.X`
+1. Make a git commit with a message: `FlatBuffers Version X.X.X`
 1. Go through the normal PR process to get the commit submitted
 1. Generate an annotated tag for the release. Make sure this is done directly in the flatbuffer repo and not via a pull request.
 
@@ -47,7 +64,7 @@ Steps to release a new version of FlatBuffers to github:
 1. Output should be on: https://pypi.org/project/flatbuffers/
 
 ## Java (Maven)
-1. Update `pom.xml` with the current version.
+
 1. Need `gpg` key installed in local keyring. 
 
     1. `gpg --import private.key`
@@ -80,12 +97,12 @@ Steps to release a new version of FlatBuffers to github:
 
 ## JavaScript/TypeScript (npm)
 
-1. Update `package.json` to latest version.
 1. `npm login`
 1. `npm publish`
 1. Should be live here relatively quickly: https://www.npmjs.com/package/flatbuffers
 
 ## Rust ([crates.io](https://crates.io/crates/flatbuffers))
+
 1. `cd rust/flatbuffers/`
 2. Verify `Cargo.toml` version
 3. `cargo publish`
