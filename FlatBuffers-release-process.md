@@ -8,6 +8,7 @@ Steps to release a new version of FlatBuffers to github:
 
    This is needed because we have a catch-22 where we use this generated file within flatc, which makes that file. But it will complain that the flatbuffer libraries mismatch.
 
+1. Update version-check in generated `tests/evolution_v1_generated.h` and `tests/evolution_v2_generated.h`
 1. Rebuild `flatc`
 1. Run `scripts/generated_code.py`
 1. Update `CHANGELOG.md`
