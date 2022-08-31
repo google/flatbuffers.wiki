@@ -21,6 +21,8 @@ Steps to release a new version of FlatBuffers to github:
 
    Note: Skip the one in `android/app/src/main/java` for now.
 
+1. Update version in `swift/FlatBuffers.podspec`
+
 # Language Distributions
 
 ## Flatc and C++
