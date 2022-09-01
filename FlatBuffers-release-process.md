@@ -11,6 +11,7 @@ Steps to release a new version of FlatBuffers to github:
 1. Update version-check in generated `tests/evolution_v1_generated.h` and `tests/evolution_v2_generated.h`
 1. Update version in `pom.xml`
 1. Update version in `package.json`
+1. Update version in `net/flatbuffers/Google.FlatBuffers.csproj`
 1. Update version in `dart/pubspec.yaml`
 1. Update version in `python/flatbuffers/_version.py`
 
@@ -96,6 +97,15 @@ Steps to release a new version of FlatBuffers to github:
 
 1. It should prompt for your password during the signing stage.
 1. It should eventually complete and show: https://search.maven.org/artifact/com.google.flatbuffers/flatbuffers-java
+
+## C# (nuget)
+
+1. Its sometimes advisable to set a `-beta.1` version in `net/flatbuffers/Google.FlatBuffers.csproj` first, to make sure everything is working with the published package. Then repeat without the beta tag.
+1. `cd net/flatbuffers`
+1. `dotnet build Google.FlatBuffers.csproj -c Release`
+1. `dotnet pack Google.FlatBuffers.csproj -c Release`
+1. `dotnet nuget push .\bin\Release\Google.FlatBuffers.XXX.nupkg --api-key <API_KEY> --source https://api.nuget.org/v3/index.json`
+1. Should appear here in a few minutes: https://www.nuget.org/packages/Google.FlatBuffers/
 
 ## JavaScript/TypeScript (npm)
 
