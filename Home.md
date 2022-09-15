@@ -7,5 +7,6 @@ As a starting point for contributors, our [Projects](https://github.com/google/f
 So far what's here:
 * [FlatBuffers Maintainers](https://github.com/google/flatbuffers/wiki/FlatBuffers-maintainers-&-governance)
 * [FlatBuffers Release Process](https://github.com/google/flatbuffers/wiki/FlatBuffers-release-process)
+* [FlatBuffers Versioning](https://github.com/google/flatbuffers/wiki/Versioning)
 * [Why FlatBuffers](https://github.com/google/flatbuffers/wiki/Why-FlatBuffers-vs-other-options%3F)
 
