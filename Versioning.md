@@ -23,9 +23,9 @@ FlatBuffers has a version in the format: `YY.MM.DD[-GITHASH]`
 
 Where `YY` is the current year minus 2000 (e.g., `2023` is `23`).
 
-The `MM` is the month from Jan (`0`) to Dec (`12`).
+The `MM` is the month from Jan (`1`) to Dec (`12`).
 
-And `DD` is the day of the month, from `0` to `31`.
+And `DD` is the day of the month, from `1` to `31`.
 
 Since it is possible for multiple releases to happen on the same date an
 optional git hash may be present. 
