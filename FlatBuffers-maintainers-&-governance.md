@@ -15,9 +15,9 @@ Each language port has at maintainers listed in order of active-ness.
 
 * C - `mikkelfj`
 * C# - `dbaileychess`, `evolutional`, `jonsimantov`
-* C++ - `vglavnyy`, `aardappel`
+* C++ - `dbaileychess`, `vglavnyy`, `aardappel`
 * Dart - `dnfield`
-* Go - `rw`
+* Go - `le-michael`, `rw` 
 * JavaScript - `bjornharrtell`, `krojew`, `evanw`, `evolutional`
 * Java - `paulovap`, `aardappel`
 * Kotlin - `paulovap`
