@@ -29,9 +29,9 @@ And `DD` is the day of the month, from `1` to `31`.
 
 An example version would be:
 
-`22.09.14`
+`22.9.14`
 
-In case of two or more releases on a given day, the format may be appended with a further `.{release #}` (e.g. `22.09.14.2` would be the second release). _This isn't intended to occur often._
+In case of two or more releases on a given day, the format may be appended with a further `.{release #}` (e.g. `22.9.14.2` would be the second release). _This isn't intended to occur often._
 
 This format has the following nice properties:
 
