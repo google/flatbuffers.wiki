@@ -14,24 +14,20 @@ Wouter van Oortmerssen (`aardappel`): Original creator of the project and lead m
 Each language port has at maintainers listed in order of active-ness.
 
 * C - `mikkelfj`
-* C# - `dbaileychess`, `evolutional`, `jonsimantov`
-* C++ - `dbaileychess`, `vglavnyy`, `aardappel`
+* C# - `dbaileychess`
+* C++ - `dbaileychess`, `aardappel`
 * Dart - `dnfield`
-* Go - `le-michael`, `rw` 
-* JavaScript - `bjornharrtell`, `krojew`, `evanw`, `evolutional`
-* Java - `paulovap`, `aardappel`
+* Go - `le-michael`
+* JavaScript - `bjornharrtell`
+* Java - `paulovap`
 * Kotlin - `paulovap`
 * Lobster - `aardappel`
-* PHP - `chobie`
-* Python - `rw`
-* Rust - `caspern`, `rw`
+* PHP -
+* Python - 
+* Rust - `caspern`
 * Swift - `mustiikhalil`
-* TypeScript - `bjornharrtell`, `krojew`
+* TypeScript - `bjornharrtell`
 * Lua - `dbaileychess`
-
-Emails (use this to contact these maintainers instead of @-mentioning them):
-
-* rw: `hello+flatbuffers@rwinslow.com`
 
 Related: https://google.github.io/flatbuffers/flatbuffers_support.html also has a list of maintainers that is likely less up to date.
 
