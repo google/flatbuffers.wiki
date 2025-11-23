@@ -13,7 +13,7 @@ a snapshot to various package managers.
 
 ## Releases
 
-Releases occur when the maintainers decide a formal release is warrented. Either
+Releases occur when the maintainers decide a formal release is warranted. Either
 some new feature is available or a critical bug is fixed. There is no real road
 map or schedule that is followed.
 
