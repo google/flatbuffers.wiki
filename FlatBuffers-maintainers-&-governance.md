@@ -5,6 +5,8 @@ Please @-mention people below in issues/PRs where appropriate.
 
 Derek Bailey (`dbaileychess`): Day to day governance of the project, and first point of contact for issues/PRs that don't have a more specific maintainer below.
 
+Justin Davis (`jtdavis777`): a volunteer and avid user of the project, assisting `dbaileychess` with the general upkeep of the repository.
+
 ### FlatBuffers BDFL
 
 Wouter van Oortmerssen (`aardappel`): Original creator of the project and lead maintainer until Dec 2021. @-mention him to chime in on tricky issues, design, historical perspective etc.
