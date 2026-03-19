@@ -13,18 +13,18 @@ Wouter van Oortmerssen (`aardappel`): Original creator of the project and lead m
 
 Each language port has at maintainers listed in order of active-ness.
 
-* C - `mikkelfj`
+* C - `mikkelfj` [inactive]
 * C# - `dbaileychess`
-* C++ - `dbaileychess`, `aardappel`
-* Dart - `dnfield`
-* Go - `le-michael`
+* C++ - `dbaileychess`, `aardappel`, `jtdavis777`
+* Dart - `dnfield` [inactive]
+* Go - `le-michael` [inactive]
 * JavaScript - `bjornharrtell`
-* Java - `paulovap`
-* Kotlin - `paulovap`
+* Java - `paulovap` [inactive]
+* Kotlin - `paulovap` [inactive]
 * Lobster - `aardappel`
 * PHP -
-* Python - 
-* Rust - `caspern`
+* Python - `jtdavis777`
+* Rust - `caspern` [inactive]
 * Swift - `mustiikhalil`
 * TypeScript - `bjornharrtell`
 * Lua - `dbaileychess`
